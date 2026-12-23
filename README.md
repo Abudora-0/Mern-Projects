@@ -27,7 +27,7 @@ shipped so far, each project with its own visual identity and its own hard
 problem, from local-first encryption to background sync engines and payment
 webhooks.
 
-- **Email:** m.abdullah21306@gmail.com
+- **Email:** abudora.dev@gmail.com
 - **LinkedIn:** [m-abdullah-94367b3a1](https://www.linkedin.com/in/m-abdullah-94367b3a1/)
 - **GitHub:** [github.com/Abudora-0](https://github.com/Abudora-0)
 
@@ -99,4 +99,4 @@ Released under the [MIT License](LICENSE).
 ## Author
 
 **M Abdullah** (Abudora)
-[github.com/Abudora-0](https://github.com/Abudora-0) &middot; [LinkedIn](https://www.linkedin.com/in/m-abdullah-94367b3a1/) &middot; m.abdullah21306@gmail.com
+[github.com/Abudora-0](https://github.com/Abudora-0) &middot; [LinkedIn](https://www.linkedin.com/in/m-abdullah-94367b3a1/) &middot; abudora.dev@gmail.com
